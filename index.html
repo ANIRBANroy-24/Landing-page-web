@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Just Another My Blog Site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+ <header>
+        <h1>My Portfolio</h1>
+        <div class="container">
+            <nav class="site-nav">
+                <a href="#home" class="nav-btn">Home</a>
+                <a href="#about" class="nav-btn">About Me</a>
+                <a href="#skills" class="nav-btn">Skills</a>
+                <a href="#works" class="nav-btn">Works</a>
+                <a href="resume.pdf" class="nav-btn" target="_blank">Resume</a>
+                <a href="#contact" class="nav-btn">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div>
+                <h2>Anirban Roy</h2>
+                <p>Hi, I am a Professional Developer.</p>
+                <a href="#contact" class="btn">Hire Me</a>
+            </div>
+            <div class="hero-image">
+                <img src="Imgweb.png" alt="Anirban Roy">
+                <!-- Make sure Imgweb.png is in the same directory or use correct relative path -->
+            </div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about" class="about container">
+            <img src="Imgweb.png" alt="Profile Image">
+            <h3>About Me</h3>
+            <p>I am a Developer blending expertise with industry know-how to guide your next property development.</p>
+            <p>Software Developers use development tools to write, edit, maintain, and test software.</p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills container">
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>React, Firebase</li>
+                <li>Responsive Web Design</li>
+                <li>Project Management</li>
+                <li>Teaching & Mentoring</li>
+            </ul>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="projects container">
+            <h3>Works</h3>
+            <ul>
+                <li><b>Portfolio Website</b>: A responsive personal website built with HTML, CSS, and JavaScript.</li>
+                <li><b>Scientific calculator </b>: That is use to calculate with scientific mathamrtical element.</li>
+            </ul>
+        </section>
+
+    <section id="contact" class="contact container">
+        <h3>Contact Me</h3>
+        <div class="contact-container">
+            <form id="contact-form" action="https://formspree.io/f/your_form_id" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <div id="form-status"></div>
+            </form>
+            <div class="info"> 
+<div class="info-container" style="font-family: Arial, sans-serif; font-size: 16px; line-height: 1.6;">
+  <p><i class="bi bi-geo-alt-fill" style="color:#007BFF; margin-right:8px;"></i> <strong>Address:</strong> 123 Street, Kolkata</p>
+  <p><i class="bi bi-envelope-fill" style="color:#007BFF; margin-right:8px;"></i> <strong>Email:</strong> <a href="mailto:geteduspark@gmail.com" style="text-decoration:none; color:inherit;">geteduspark@gmail.com</a></p>
+  <p><i class="bi bi-telephone-fill" style="color:#007BFF; margin-right:8px;"></i> <strong>Phone:</strong> <a href="tel:+919876543210" style="text-decoration:none; color:inherit;">+91 98765 43210</a></p>
+</div>
+
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.822633993506!2d88.36389531496337!3d22.572646685176213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0277bda4a132e5%3A0x46fa5e1a98e6f02b!2sKolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1625510549394!5m2!1sen!2sin"
+          width="100%"
+          height="400"
+          style="border:0; border-radius: 8px;"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 ANIRBAN ROY. All rights reserved.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
